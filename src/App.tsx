@@ -1232,7 +1232,9 @@ const Socials = () => {
                           : "We'd love to hear your thoughts! Fill out the form, and we will get back to you shortly."}
                       </p>
 
-                      <form onSubmit={handleSubmit} className="space-y-4">
+                      <form action="https://api.web3forms.com/submit" method="POST" className="space-y-4">
+  <input type="hidden" name="access_key" value="9ec0dc88-7d1c-4c09-8588-79888929ce03" />
+  <input type="checkbox" name="botcheck" style={{ display: 'none' }} />
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                           <div>
                             <label className="text-[11px] uppercase tracking-wider font-bold text-melit-brown/50 block mb-1.5 ml-1">
