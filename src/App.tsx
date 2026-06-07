@@ -5,6 +5,7 @@
 
 import React, { createContext, useContext, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
+import { Analytics } from '@vercel/analytics/react';
 import { 
   CheckCircle2, 
   Leaf, 
@@ -1828,6 +1829,7 @@ export default function App() {
           </AnimatePresence>
         </main>
         <Footer />
+        <Analytics />
       </div>
     </LanguageProvider>
   );
