@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap&subset=latin,latin-ext');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-melit-beige: #F5F3ED;
+  --color-melit-mint: #B8D8C0;
+  --color-melit-pink: #EDA275;
+  --color-melit-orange: #EDA275;
+  --color-melit-gold: #DFB765;
+  --color-melit-brown: #4A3728;
+  --color-melit-glass: rgba(255, 255, 255, 0.25);
+}
+
+@layer base {
+  body {
+    @apply bg-melit-beige text-melit-brown font-sans antialiased;
+  }
+}
+
+.glass {
+  @apply backdrop-blur-md bg-white/20 border border-white/30;
+}
+
